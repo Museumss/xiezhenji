@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>暖影 LUMIÉRE · 写真艺术集</title>
+  <meta name="description" content="暖影 LUMIÉRE — 用光影记录温柔瞬间的写真艺术集。人像、光影、旅途与静物的诗意呈现。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Noto+Serif+SC:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 加载动画 -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-word">LUMIÉRE</span>
+      <div class="loader-line"><span></span></div>
+    </div>
+  </div>
+
+  <!-- 顶部导航 -->
+  <header class="header" id="header">
+    <a href="#home" class="logo">
+      <span class="logo-mark">L</span>
+      <span class="logo-text">LUMIÉRE<span class="logo-dot">.</span></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#home" class="nav-link active">首页</a>
+      <a href="#gallery" class="nav-link">作品集</a>
+      <a href="#about" class="nav-link">关于</a>
+      <a href="#contact" class="nav-link">联系</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="菜单">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- 首页 Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=1920&q=85" alt="写真主视觉" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">PHOTOGRAPHY COLLECTION · 2024</p>
+      <h1 class="hero-title">
+        <span class="title-line">光影之间，</span>
+        <span class="title-line"><em>温柔</em>常在。</span>
+      </h1>
+      <p class="hero-subtitle">用镜头收藏那些转瞬即逝的温柔，让每一帧都成为永恒的诗。</p>
+      <a href="#gallery" class="hero-btn">
+        <span>探索作品</span>
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 4v16m0 0l-6-6m6 6l6-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <div class="hero-scroll">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- 简介区 -->
+  <section class="intro section">
+    <div class="container">
+      <div class="intro-grid">
+        <div class="intro-label reveal">
+          <span class="section-num">01</span>
+          <span class="section-label">关于影像</span>
+        </div>
+        <div class="intro-body reveal">
+          <h2 class="intro-heading">每一张照片，<br />都是一次<em>与时间</em>的对话。</h2>
+          <p class="intro-text">暖影 LUMIÉRE 是一个专注于人像与艺术摄影的写真集。我们相信，真正的美不在于完美的构图，而在于那些不经意间流露的真情实感——一束午后的光、一个浅浅的微笑、一段安静的时光。</p>
+          <p class="intro-text">这里收录了我们对美的观察与表达，愿你在此找到属于自己的那份温柔。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品集 -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="gallery-header reveal">
+        <div class="gallery-title-wrap">
+          <span class="section-num">02</span>
+          <h2 class="gallery-title">精选<em>作品</em></h2>
+        </div>
+        <p class="gallery-desc">在光影的交错中，寻找那些值得被记住的瞬间。</p>
+      </div>
+
+      <!-- 分类筛选 -->
+      <div class="filters reveal" id="filters">
+        <button class="filter-btn active" data-filter="all">全部作品</button>
+        <button class="filter-btn" data-filter="portrait">人像写真</button>
+        <button class="filter-btn" data-filter="light">光影艺术</button>
+        <button class="filter-btn" data-filter="travel">旅途拾光</button>
+        <button class="filter-btn" data-filter="still">静物之美</button>
+      </div>
+
+      <!-- 作品网格 -->
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- 由 JS 动态生成 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 引言区 -->
+  <section class="quote-section">
+    <div class="quote-bg">
+      <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1920&q=85" alt="光影背景" />
+    </div>
+    <div class="quote-overlay"></div>
+    <div class="quote-content reveal">
+      <span class="quote-mark">"</span>
+      <p class="quote-text">摄影，是把<em>转瞬即逝</em>的光，<br />留在永恒的纸上。</p>
+      <p class="quote-author">— LUMIÉRE STUDIO</p>
+    </div>
+  </section>
+
+  <!-- 关于区 -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=900&q=85" alt="摄影师工作场景" />
+          <div class="about-image-frame"></div>
+        </div>
+        <div class="about-content reveal">
+          <span class="section-num">03</span>
+          <h2 class="about-title">关于<em>我们</em></h2>
+          <p class="about-text">LUMIÉRE  Studio 由一群热爱摄影的创作者组成。我们痴迷于自然光的质感，钟情于那些带着温度的画面，致力于用镜头讲述关于美的故事。</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num" data-count="8">0</span><span class="stat-label">年摄影经验</span></div>
+            <div class="stat"><span class="stat-num" data-count="1200">0</span><span class="stat-label">幅作品</span></div>
+            <div class="stat"><span class="stat-num" data-count="50">0</span><span class="stat-label">个拍摄项目</span></div>
+          </div>
+          <a href="#contact" class="about-link">开始合作 <svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 12h14m0 0l-6-6m6 6l-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系区 -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-inner reveal">
+        <span class="section-num">04</span>
+        <h2 class="contact-title">让我们<em>一起</em>，<br />创造美好的画面。</h2>
+        <p class="contact-text">有拍摄需求或合作意向？欢迎随时联系我们。</p>
+        <a href="mailto:hello@lumiere.studio" class="contact-btn">hello@lumiere.studio <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 12h14m0 0l-6-6m6 6l-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-text">LUMIÉRE<span class="logo-dot">.</span></span>
+          <p>用光影收藏温柔瞬间</p>
+        </div>
+        <div class="footer-links">
+          <a href="#home">首页</a>
+          <a href="#gallery">作品集</a>
+          <a href="#about">关于</a>
+          <a href="#contact">联系</a>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Behance">BE</a>
+          <a href="#" aria-label="微博">WB</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 LUMIÉRE Studio. All rights reserved.</p>
+        <p>Made with <span>♥</span> and light</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 灯箱 -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-backdrop"></div>
+    <button class="lightbox-close" id="lightboxClose" aria-label="关闭">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="上一张">&#8249;</button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg" />
+      <div class="lightbox-caption">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxCategory"></p>
+      </div>
+    </div>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="下一张">&#8250;</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
